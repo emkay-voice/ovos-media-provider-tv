@@ -31,7 +31,7 @@ There are no streams in this package:
 | [ovos-tv-provider-public](https://github.com/emkay-voice/ovos-tv-provider-public) | the United Nations' and the European Union's own television |
 | [ovos-tv-provider-dr](https://github.com/emkay-voice/ovos-tv-provider-dr) | DR1, DR2 and DR Ramasjang, live, in Denmark; you turn it on yourself |
 | [ovos-tv-provider-dk-regions](https://github.com/emkay-voice/ovos-tv-provider-dk-regions) | TV 2 Fyn, TV2 Bornholm, Kosmopol, tvSyd and TV2 Østjylland, live, in Denmark; you turn it on yourself |
-| [ovos-tv-provider-parliaments](https://github.com/emkay-voice/ovos-tv-provider-parliaments) | the parliaments of Denmark, Ireland, the Netherlands, Italy, Spain, New Zealand, Brazil and Chile, live; you turn it on yourself |
+| [ovos-tv-provider-parliaments](https://github.com/emkay-voice/ovos-tv-provider-parliaments) | parliaments from twelve countries, live; you turn it on yourself |
 | [ovos-tv-provider-ebc](https://github.com/emkay-voice/ovos-tv-provider-ebc) | TV Brasil, Canal Gov and Canal Educação, live; you turn it on yourself |
 | [ovos-tv-provider-youtube](https://github.com/emkay-voice/ovos-tv-provider-youtube) | YouTube channels you follow, in YouTube's own player |
 | [ovos-tv-provider-peertube](https://github.com/emkay-voice/ovos-tv-provider-peertube) | channels and playlists you follow on any PeerTube server, in the server's own player |
