@@ -48,6 +48,7 @@ class Channel:
     logo: str = ""                # the address of its logo, https; best on a dark ground. Else the TV guide's, else its first letter
     queue: Tuple[Tuple[str, int], ...] = ()    # a "player" with one page for each video: (its address, how many seconds it lasts),
     #                                shown one after the other and round again; "{at}" in it: where to go on after a break
+    sometimes: bool = False       # it sends now and then, as a parliament does: no picture is no mistake, it isn't on right now
 
 
 @dataclass
