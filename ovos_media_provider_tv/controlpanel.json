@@ -16,7 +16,7 @@
    "query": "ovos.tv.channels",
    "key": "id",
    "title": "{name}",
-   "text": "{sender}",
+   "text": "{about}",
    "meta": {
     "key": "fields.now",
     "en": "{now}"

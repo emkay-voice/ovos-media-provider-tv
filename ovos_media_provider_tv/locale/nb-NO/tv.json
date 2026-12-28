@@ -13,5 +13,23 @@
  "own": "Lagt til av deg",
  "lent_name": "Husets kanaler",
  "lent_about": "Kanaler og program som huset ditt låner ut til denne Emkay.",
- "lends": "Det gjelder også det huset låner ut til dine Emkay-enheter."
+ "lends": "Det gjelder også det huset låner ut til dine Emkay-enheter.",
+ "behind": {
+  "owner": "Eier",
+  "money": "Finansiering",
+  "state": "staten",
+  "public": "en offentlig institusjon",
+  "licence": "lisens eller medieavgift",
+  "parliament": "parlamentet",
+  "international": "internasjonale organisasjoner",
+  "ads": "reklame",
+  "private": "private midler",
+  "donations": "donasjoner"
+ },
+ "not_shown": {
+  "eu": {
+   "say": "RT og Sputnik kan ikke vises her. EU har forbudt å sende dem eller hjelpe til med det.",
+   "law": "Rådsforordning (EU) nr. 833/2014, artikkel 2f og vedlegg XV"
+  }
+ }
 }

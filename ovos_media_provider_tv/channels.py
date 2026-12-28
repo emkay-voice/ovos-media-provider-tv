@@ -196,7 +196,7 @@ class Channels:
                 continue
             channel = Channel(**{k: v for k, v in c.items() if k in Channel.__dataclass_fields__})
             channel.id = c["id"].partition("/")[2]
-            channel.queue = tuple((a, s) for a, s in channel.queue)
+            channel.queue, channel.paid_by = tuple((a, s) for a, s in channel.queue), tuple(channel.paid_by)
             if not fits(channel):
                 out[c["id"]] = channel
         return out

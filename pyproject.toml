@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "ovos-media-provider-tv"
-version = "0.1.0a2"
+version = "0.1.0a3"
 description = "\"Play France 24\": television channels and films by their name, for OpenVoiceOS' media player. The channels come from small providers, one for each source, and from you. Made for Emkay, works on any OpenVoiceOS with a screen"
 readme = "README.md"
 license = {text = "Apache-2.0"}

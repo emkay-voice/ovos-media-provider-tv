@@ -21,8 +21,11 @@ point "ovos.tv.provider". ovos-media-provider-tv finds it, and has no channels o
 A channel must say who sends it and why it may be shown (`sender`, `why`); one that doesn't is left out.
 Nothing here knows about OpenVoiceOS or the screen. Times are seconds since 1970.
 """
+import re
 from dataclasses import dataclass, field
 from typing import Dict, List, Optional, Tuple
+
+from .behind import PAID_BY
 
 #: how a channel is shown
 FILMS = "films"       # its programmes are films, played one after the other by the clock (Programme.url)
@@ -48,6 +51,12 @@ class Channel:
     logo: str = ""                # the address of its logo, https; best on a dark ground. Else the TV guide's, else its first letter
     queue: Tuple[Tuple[str, int], ...] = ()    # a "player" with one page for each video: (its address, how many seconds it lasts),
     #                                shown one after the other and round again; "{at}" in it: where to go on after a break
+    # who is behind it (behind.py makes the words). Not known: nothing, never a guess
+    owner: str = ""               # "state", "public" (a public corporation) or "parliament", of the country in paid_from; else its name
+    paid_by: Tuple[str, ...] = ()  # what pays for it, the most first: "state", "public", "licence" (a licence fee or a levy on media),
+    #                                "parliament", "international" (the UN, the EU), "ads", "private", "donations"
+    paid_from: str = ""           # which country, "QA", or "UN" or "EU"
+    behind_source: str = ""       # where one can read it, https
     sometimes: bool = False       # it sends now and then, as a parliament does: no picture is no mistake, it isn't on right now
 
 
@@ -108,4 +117,8 @@ def fits(channel) -> str:
         return "its address must start with https://"
     if channel.queue and (channel.kind != PLAYER or not all(a.startswith("https://") and s > 0 for a, s in channel.queue)):
         return "only a player has a queue, of addresses that start with https:// and seconds"
+    if not set(channel.paid_by) <= set(PAID_BY) or channel.paid_from and not re.fullmatch("[A-Z]{2}", channel.paid_from):
+        return f"it is paid by {', '.join(PAID_BY)}, and paid_from is a country like QA"
+    if (channel.owner or channel.paid_by) and not channel.behind_source.startswith("https://"):
+        return "who is behind it needs a behind_source to read it at"
     return ""

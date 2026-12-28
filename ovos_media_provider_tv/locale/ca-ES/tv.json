@@ -14,5 +14,23 @@
  "own": "Afegida per tu",
  "lent_name": "Els canals de la casa",
  "lent_about": "Canals i programació que la teva casa deixa a aquest Emkay.",
- "lends": "Això val també per al que la casa deixa als teus Emkay."
+ "lends": "Això val també per al que la casa deixa als teus Emkay.",
+ "behind": {
+  "owner": "Propietari",
+  "money": "Finançament",
+  "state": "l’Estat",
+  "public": "una corporació pública",
+  "licence": "un cànon o una taxa audiovisual",
+  "parliament": "el parlament",
+  "international": "organitzacions internacionals",
+  "ads": "la publicitat",
+  "private": "diners privats",
+  "donations": "donacions"
+ },
+ "not_shown": {
+  "eu": {
+   "say": "RT i Sputnik no es poden mostrar aquí. La UE ha prohibit emetre’ls o ajudar a fer-ho.",
+   "law": "Reglament (UE) núm. 833/2014 del Consell, article 2 septies i annex XV"
+  }
+ }
 }

@@ -47,6 +47,15 @@ on the channel, at most once a day.
 **A logo.** The TV guide has those of ordinary channels, found by the channel's name (or by `listing`). Another channel can give its own:
 `logo="https://…/logo.png"`, best one that is seen on a dark ground. Without one its first letter is shown.
 
+**Who is behind it.** Every channel should say who owns it and who pays for it, in the same words for all, without judging:
+`owner="state"` (or `"public"` for a public corporation, `"parliament"`, or a name: `"Alpac Capital"`), `paid_by=("state", "ads")`
+with the most first, `paid_from="FR"` for the country, or `"UN"` or `"EU"`, and `behind_source="https://…"` where one can read it.
+The words are made in the user's language: "Owner: the state (France). Funding: the state, advertising." They stand at the channel in
+the control panel, and ovos-skill-tv answers "who is behind France 24?". Look each channel up, and leave out what you don't know.
+[State Media Monitor](https://statemediamonitor.com) tells it the same way for many: use what it says about ownership and money,
+not its grades. `paid_by` can be `state`, `public`, `licence` (a licence fee or a levy on media), `parliament`, `international`,
+`ads`, `private` and `donations`.
+
 **A channel that sends now and then,** as a parliament that is on during its meetings: `sometimes=True`. When there is no picture,
 ovos-skill-tv says that it isn't on right now, instead of that something is wrong, and tries again.
 

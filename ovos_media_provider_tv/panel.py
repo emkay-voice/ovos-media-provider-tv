@@ -22,6 +22,7 @@ from ovos_utils.log import LOG
 from ovos_utils.ocp import MediaEntry, MediaType, PlaybackType
 
 from . import own
+from .behind import about
 from .channels import LENT, texts
 
 NAME = "tv"
@@ -94,7 +95,7 @@ class Panel:
 
     def list(self, message):
         if not self.channels.told:
-            self._reply(message, items=[{"id": id_, "name": c.name, "now": "", "sender": c.sender} for id_, c in self.channels.lineup(self.lang).items()])
+            self._reply(message, items=[{"id": id_, "name": c.name, "now": "", "about": about(c, self.lang)} for id_, c in self.channels.lineup(self.lang).items()])
 
     def show(self, message):
         if self.channels.told:

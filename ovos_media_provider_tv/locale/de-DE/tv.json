@@ -16,5 +16,23 @@
  "own": "Von dir hinzugefügt",
  "lent_name": "Die Sender des Hauses",
  "lent_about": "Sender und Programm, die dein Haus diesem Emkay leiht.",
- "lends": "Das gilt auch für das, was das Haus deinen Emkays leiht."
+ "lends": "Das gilt auch für das, was das Haus deinen Emkays leiht.",
+ "behind": {
+  "owner": "Eigentümer",
+  "money": "Finanzierung",
+  "state": "der Staat",
+  "public": "eine öffentliche Einrichtung",
+  "licence": "Rundfunkbeitrag oder Medienabgabe",
+  "parliament": "das Parlament",
+  "international": "internationale Organisationen",
+  "ads": "Werbung",
+  "private": "privates Geld",
+  "donations": "Spenden"
+ },
+ "not_shown": {
+  "eu": {
+   "say": "RT und Sputnik können hier nicht gezeigt werden. Die EU hat verboten, sie zu senden oder dabei zu helfen.",
+   "law": "Verordnung (EU) Nr. 833/2014 des Rates, Artikel 2f und Anhang XV"
+  }
+ }
 }

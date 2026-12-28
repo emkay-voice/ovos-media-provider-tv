@@ -14,5 +14,23 @@
  "own": "Engadida por ti",
  "lent_name": "As canles da casa",
  "lent_about": "Canles e programación que a túa casa lle presta a este Emkay.",
- "lends": "Isto vale tamén para o que a casa lles presta aos teus Emkay."
+ "lends": "Isto vale tamén para o que a casa lles presta aos teus Emkay.",
+ "behind": {
+  "owner": "Propietario",
+  "money": "Financiamento",
+  "state": "o Estado",
+  "public": "unha corporación pública",
+  "licence": "un canon ou unha taxa audiovisual",
+  "parliament": "o parlamento",
+  "international": "organizacións internacionais",
+  "ads": "a publicidade",
+  "private": "diñeiro privado",
+  "donations": "doazóns"
+ },
+ "not_shown": {
+  "eu": {
+   "say": "RT e Sputnik non se poden mostrar aquí. A UE prohibiu emitilos ou axudar a facelo.",
+   "law": "Regulamento (UE) n.º 833/2014 do Consello, artigo 2 septies e anexo XV"
+  }
+ }
 }

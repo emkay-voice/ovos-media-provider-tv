@@ -18,5 +18,23 @@
  "own": "Added by you",
  "lent_name": "The house's channels",
  "lent_about": "Channels and programmes your house lends to this Emkay.",
- "lends": "This also covers what the house lends to your Emkays."
+ "lends": "This also covers what the house lends to your Emkays.",
+ "behind": {
+  "owner": "Owner",
+  "money": "Funding",
+  "state": "the state",
+  "public": "a public corporation",
+  "licence": "a licence fee or media levy",
+  "parliament": "the parliament",
+  "international": "international organisations",
+  "ads": "advertising",
+  "private": "private money",
+  "donations": "donations"
+ },
+ "not_shown": {
+  "eu": {
+   "say": "RT and Sputnik can't be shown here. The EU has banned broadcasting them, or helping to.",
+   "law": "Council Regulation (EU) No 833/2014, Article 2f and Annex XV"
+  }
+ }
 }

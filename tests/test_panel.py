@@ -11,7 +11,7 @@ def played(tv):
 
 
 def test_the_channels(tv):
-    assert [(i["id"], i["now"], i["sender"]) for i in ask(tv, "channels")["items"]] == \
+    assert [(i["id"], i["now"], i["about"]) for i in ask(tv, "channels")["items"]] == \
         [("films/space", "", "An archive"), ("live/un", "", "The UN"), ("live/eu", "", "The EU")]
 
 

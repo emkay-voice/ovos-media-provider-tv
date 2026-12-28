@@ -16,5 +16,23 @@
  "own": "Door jou toegevoegd",
  "lent_name": "De zenders van het huis",
  "lent_about": "Zenders en programma's die je huis aan deze Emkay uitleent.",
- "lends": "Dit geldt ook voor wat het huis aan je Emkays uitleent."
+ "lends": "Dit geldt ook voor wat het huis aan je Emkays uitleent.",
+ "behind": {
+  "owner": "Eigenaar",
+  "money": "Financiering",
+  "state": "de staat",
+  "public": "een publieke instelling",
+  "licence": "een omroepbijdrage of mediaheffing",
+  "parliament": "het parlement",
+  "international": "internationale organisaties",
+  "ads": "reclame",
+  "private": "particulier geld",
+  "donations": "donaties"
+ },
+ "not_shown": {
+  "eu": {
+   "say": "RT en Sputnik kunnen hier niet worden getoond. De EU heeft verboden ze uit te zenden of daarbij te helpen.",
+   "law": "Verordening (EU) nr. 833/2014 van de Raad, artikel 2 septies en bijlage XV"
+  }
+ }
 }

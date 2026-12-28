@@ -14,5 +14,23 @@
  "own": "Añadida por ti",
  "lent_name": "Los canales de la casa",
  "lent_about": "Canales y programación que tu casa presta a este Emkay.",
- "lends": "Esto vale también para lo que la casa presta a tus Emkay."
+ "lends": "Esto vale también para lo que la casa presta a tus Emkay.",
+ "behind": {
+  "owner": "Propietario",
+  "money": "Financiación",
+  "state": "el Estado",
+  "public": "una corporación pública",
+  "licence": "un canon o una tasa audiovisual",
+  "parliament": "el parlamento",
+  "international": "organizaciones internacionales",
+  "ads": "la publicidad",
+  "private": "dinero privado",
+  "donations": "donaciones"
+ },
+ "not_shown": {
+  "eu": {
+   "say": "RT y Sputnik no se pueden mostrar aquí. La UE ha prohibido emitirlos o ayudar a hacerlo.",
+   "law": "Reglamento (UE) n.º 833/2014 del Consejo, artículo 2 septies y anexo XV"
+  }
+ }
 }

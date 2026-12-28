@@ -10,5 +10,23 @@
  "own": "Zuk gehitua",
  "lent_name": "Etxeko kanalak",
  "lent_about": "Zure etxeak Emkay honi uzten dizkion kanalak eta programazioa.",
- "lends": "Hau etxeak zure Emkay-ei uzten dienerako ere balio du."
+ "lends": "Hau etxeak zure Emkay-ei uzten dienerako ere balio du.",
+ "behind": {
+  "owner": "Jabea",
+  "money": "Finantzaketa",
+  "state": "estatua",
+  "public": "erakunde publiko bat",
+  "licence": "kanona edo ikus-entzunezko tasa",
+  "parliament": "parlamentua",
+  "international": "nazioarteko erakundeak",
+  "ads": "publizitatea",
+  "private": "diru pribatua",
+  "donations": "dohaintzak"
+ },
+ "not_shown": {
+  "eu": {
+   "say": "RT eta Sputnik ezin dira hemen erakutsi. EBk debekatu egin du haiek ematea edo horretan laguntzea.",
+   "law": "Kontseiluaren 833/2014 (EB) Erregelamendua, 2 septies artikulua eta XV. eranskina"
+  }
+ }
 }
