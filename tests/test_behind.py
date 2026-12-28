@@ -18,6 +18,9 @@ def test_who_is_behind_it():
     assert behind(channel(owner="Alpac Capital", paid_by=("ads", "international"), paid_from="EU"), "da-DK") == "Ejer: Alpac Capital. Finansiering: reklamer, Den Europæiske Union."
     assert behind(channel(owner="The network", paid_by=("state",), paid_from="QA"), "da-DK") == "Ejer: The network. Finansiering: staten (Qatar)."
     assert behind(channel(paid_by=("donations",)), "en-US") == "Funding: donations." and behind(channel(), "en-US") == ""
+    some = behind(channel(owner="Alpac Capital", paid_by=("international", "unknown"), paid_from="EU"), "da-DK")
+    assert some.startswith("Ejer: Alpac Capital. Finansiering: Den Europæiske Union. Vi mangler oplysninger om resten af pengene.")
+    assert behind(channel(paid_by=("ads",)), "") == "Funding: advertising."          # a provider that hasn't been asked in a language yet
     assert about(channel(paid_by=("ads",)), "xx-XX") == "The sender · Funding: advertising. · example.org" and about(channel(), "en-US") == "The sender"
 
 

@@ -26,7 +26,8 @@
   "international": "internationale organisationer",
   "ads": "reklamer",
   "private": "private midler",
-  "donations": "donationer"
+  "donations": "donationer",
+  "unknown": "Vi mangler oplysninger om resten af pengene. Det kan være reklamer, virksomheder, der giver penge, eller penge fra udlandet."
  },
  "not_shown": {
   "eu": {

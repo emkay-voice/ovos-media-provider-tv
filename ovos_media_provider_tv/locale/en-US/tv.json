@@ -29,7 +29,8 @@
   "international": "international organisations",
   "ads": "advertising",
   "private": "private money",
-  "donations": "donations"
+  "donations": "donations",
+  "unknown": "We lack information about the rest of the money. It may be advertising, companies that give money, or money from abroad."
  },
  "not_shown": {
   "eu": {

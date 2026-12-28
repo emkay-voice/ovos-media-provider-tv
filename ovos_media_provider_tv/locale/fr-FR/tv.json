@@ -28,7 +28,8 @@
   "international": "des organisations internationales",
   "ads": "la publicité",
   "private": "des fonds privés",
-  "donations": "des dons"
+  "donations": "des dons",
+  "unknown": "Il nous manque des informations sur le reste de l’argent. Il peut s’agir de publicité, d’entreprises qui donnent de l’argent ou d’argent de l’étranger."
  },
  "not_shown": {
   "eu": {

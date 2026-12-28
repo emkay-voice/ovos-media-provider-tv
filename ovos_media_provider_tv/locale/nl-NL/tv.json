@@ -27,7 +27,8 @@
   "international": "internationale organisaties",
   "ads": "reclame",
   "private": "particulier geld",
-  "donations": "donaties"
+  "donations": "donaties",
+  "unknown": "We missen informatie over de rest van het geld. Het kan reclame zijn, bedrijven die geld geven, of geld uit het buitenland."
  },
  "not_shown": {
   "eu": {

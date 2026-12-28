@@ -21,7 +21,7 @@ from urllib.parse import urlsplit
 
 HERE = Path(__file__).parent
 #: what a channel can be paid by; the first four are those of a country (Channel.paid_from)
-PAID_BY = ("state", "public", "licence", "parliament", "international", "ads", "private", "donations")
+PAID_BY = ("state", "public", "licence", "parliament", "international", "ads", "private", "donations", "unknown")
 #: an owner that isn't a name
 OWNERS = ("state", "public", "parliament")
 OF_A_COUNTRY = PAID_BY[:4]
@@ -30,7 +30,7 @@ OF_A_COUNTRY = PAID_BY[:4]
 @lru_cache(maxsize=4)
 def _words(lang):
     folder = HERE / "locale" / lang
-    return json.loads(((folder if folder.is_dir() else HERE / "locale" / "en-US") / "tv.json").read_text(encoding="utf-8"))
+    return json.loads(((folder if lang and folder.is_dir() else HERE / "locale" / "en-US") / "tv.json").read_text(encoding="utf-8"))
 
 
 @lru_cache(maxsize=4)
@@ -53,8 +53,9 @@ def behind(channel, lang):
         return f"{words[kind]} ({country})"
 
     owner = channel.owner and (word(channel.owner) if channel.owner in OWNERS else channel.owner)
-    money = ", ".join(word(kind) for kind in channel.paid_by)
-    return " ".join(f"{words[name]}: {what}." for name, what in (("owner", owner), ("money", money)) if what)
+    money = ", ".join(word(kind) for kind in channel.paid_by if kind != "unknown")
+    told = [f"{words[name]}: {what}." for name, what in (("owner", owner), ("money", money)) if what]
+    return " ".join(told + ([words["unknown"]] if "unknown" in channel.paid_by else []))       # said, not guessed at
 
 
 def about(channel, lang):

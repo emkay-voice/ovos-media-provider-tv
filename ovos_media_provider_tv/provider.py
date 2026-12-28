@@ -54,7 +54,8 @@ class Channel:
     # who is behind it (behind.py makes the words). Not known: nothing, never a guess
     owner: str = ""               # "state", "public" (a public corporation) or "parliament", of the country in paid_from; else its name
     paid_by: Tuple[str, ...] = ()  # what pays for it, the most first: "state", "public", "licence" (a licence fee or a levy on media),
-    #                                "parliament", "international" (the UN, the EU), "ads", "private", "donations"
+    #                                "parliament", "international" (the UN, the EU), "ads", "private", "donations"; "unknown" last: we lack
+    #                                information about the rest, and it is said
     paid_from: str = ""           # which country, "QA", or "UN" or "EU"
     behind_source: str = ""       # where one can read it, https
     sometimes: bool = False       # it sends now and then, as a parliament does: no picture is no mistake, it isn't on right now

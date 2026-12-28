@@ -25,7 +25,8 @@
   "international": "organizações internacionais",
   "ads": "publicidade",
   "private": "dinheiro privado",
-  "donations": "donativos"
+  "donations": "donativos",
+  "unknown": "Faltam-nos informações sobre o resto do dinheiro. Pode ser publicidade, empresas que dão dinheiro ou dinheiro do estrangeiro."
  },
  "not_shown": {
   "eu": {

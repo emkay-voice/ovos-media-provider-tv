@@ -21,7 +21,8 @@
   "international": "nazioarteko erakundeak",
   "ads": "publizitatea",
   "private": "diru pribatua",
-  "donations": "dohaintzak"
+  "donations": "dohaintzak",
+  "unknown": "Gainerako diruari buruzko informazioa falta zaigu. Publizitatea, dirua ematen duten enpresak edo atzerriko dirua izan daiteke."
  },
  "not_shown": {
   "eu": {

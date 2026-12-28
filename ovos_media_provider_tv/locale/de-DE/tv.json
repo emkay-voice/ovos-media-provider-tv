@@ -27,7 +27,8 @@
   "international": "internationale Organisationen",
   "ads": "Werbung",
   "private": "privates Geld",
-  "donations": "Spenden"
+  "donations": "Spenden",
+  "unknown": "Über das übrige Geld fehlen uns Angaben. Es können Werbung, Firmen, die Geld geben, oder Geld aus dem Ausland sein."
  },
  "not_shown": {
   "eu": {

@@ -25,7 +25,8 @@
   "international": "organitzacions internacionals",
   "ads": "la publicitat",
   "private": "diners privats",
-  "donations": "donacions"
+  "donations": "donacions",
+  "unknown": "Ens falta informació sobre la resta dels diners. Pot ser publicitat, empreses que donen diners o diners de l’estranger."
  },
  "not_shown": {
   "eu": {

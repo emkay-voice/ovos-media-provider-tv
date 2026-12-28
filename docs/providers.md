@@ -54,7 +54,7 @@ The words are made in the user's language: "Owner: the state (France). Funding: 
 the control panel, and ovos-skill-tv answers "who is behind France 24?". Look each channel up, and leave out what you don't know.
 [State Media Monitor](https://statemediamonitor.com) tells it the same way for many: use what it says about ownership and money,
 not its grades. `paid_by` can be `state`, `public`, `licence` (a licence fee or a levy on media), `parliament`, `international`,
-`ads`, `private` and `donations`.
+`ads`, `private` and `donations`. When only some of it can be found, put `unknown` last: it is then said that we lack information about the rest.
 
 **A channel that sends now and then,** as a parliament that is on during its meetings: `sometimes=True`. When there is no picture,
 ovos-skill-tv says that it isn't on right now, instead of that something is wrong, and tries again.

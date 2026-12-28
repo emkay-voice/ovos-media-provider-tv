@@ -25,7 +25,8 @@
   "international": "organizacións internacionais",
   "ads": "a publicidade",
   "private": "diñeiro privado",
-  "donations": "doazóns"
+  "donations": "doazóns",
+  "unknown": "Fáltanos información sobre o resto do diñeiro. Pode ser publicidade, empresas que dan diñeiro ou diñeiro do estranxeiro."
  },
  "not_shown": {
   "eu": {

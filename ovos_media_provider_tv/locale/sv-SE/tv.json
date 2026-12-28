@@ -24,7 +24,8 @@
   "international": "internationella organisationer",
   "ads": "reklam",
   "private": "privata medel",
-  "donations": "donationer"
+  "donations": "donationer",
+  "unknown": "Vi saknar uppgifter om resten av pengarna. Det kan vara reklam, företag som ger pengar eller pengar från utlandet."
  },
  "not_shown": {
   "eu": {
