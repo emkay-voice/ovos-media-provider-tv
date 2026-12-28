@@ -1,0 +1,20 @@
+{
+ "in": [
+  "nella",
+  "nel",
+  "in",
+  "sulla",
+  "su"
+ ],
+ "film_words": [
+  "il film",
+  "film",
+  "il cartone",
+  "il canale",
+  "in tv"
+ ],
+ "own": "Aggiunto da te",
+ "lent_name": "I canali della casa",
+ "lent_about": "Canali e programmi che la tua casa presta a questo Emkay.",
+ "lends": "Questo vale anche per ciò che la casa presta ai tuoi Emkay."
+}

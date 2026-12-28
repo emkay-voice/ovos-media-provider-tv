@@ -1,0 +1,92 @@
+# The bus messages this repo sends and hears – read by the Emkay technical manual
+# (emkay.ai/technical-manual), format: github.com/emkay-voice/design/blob/main/guide/bus.md
+
+emits:
+  ovos.tv.changed:
+    when: there are other channels than before – a provider was installed, removed, turned on or off, or has others itself, or the user added or removed a channel
+  ovos.tv.told.get:
+    when: the provider has got its bus – asks ovos-skill-tv, when that runs in another process, what it knows
+  ovos.common_play.play:
+    when: 'control panel, without ovos-skill-tv: a channel is chosen'
+    data: media, playlist, disambiguation, announce_end
+  ovos.common_play.stop:
+    when: 'control panel, without ovos-skill-tv: the television is turned off'
+  ovos.common_play.SEI.get:
+    when: the provider has got its bus – can the media player here show a web page (`webplayer`)? Then there is a screen
+  ovos.local_only.status:
+    when: the provider has got its bus – asks whether the device keeps to itself
+listens:
+  ovos.tv.told:
+    does: 'from ovos-skill-tv: it is here to show what is found, and this is what it knows of the house. Empty: it has stopped'
+    data:
+      screenless: true when there is no screen here
+      rooms: the rooms with a screen
+      house: 'the channels the house''s screens have themselves: {id: {name, sender, …}}'
+      library: 'the films they have: [{id, title, year}]'
+      borrowed: the channels the house lends
+      films: the films the house lends
+  ovos.tv.changed:
+    does: reads the settings again, when another process has changed them
+  ovos.common_play.SEI.get.response:
+    does: learns which devices have a screen that can show it, each by its session
+    data: SEI
+  ovos.common_play.play:
+    does: learns whether what plays is a channel, for "Turn off" in the control panel
+  ovos.tv.channels:
+    does: 'control panel: the channels and who sends each. When ovos-skill-tv is here it answers instead, with what is on now. So it does the next two'
+    group: read
+    reply: '{items: [{id, name, now, sender}]}'
+  ovos.tv.show:
+    does: 'control panel: plays a channel, through the media player'
+    group: control
+    data:
+      id: provider/channel
+    reply: '{shown} or {error: a label of the page}'
+  ovos.tv.hide:
+    does: 'control panel: stops it'
+    group: control
+    reply: '{hidden}'
+  ovos.tv.providers:
+    does: 'control panel: the providers installed, and the terms of those not turned on yet'
+    group: read
+    reply: '{items: [{id, name, about, on, ask, can}]}'
+  ovos.tv.provider.turn:
+    does: 'control panel: turns a provider on or off. For one with terms, on means the user has read them'
+    group: admin
+    data:
+      id: the provider
+    reply: '{on} or {error}'
+  ovos.tv.own.list:
+    does: 'control panel: the channels the user has added'
+    group: read
+    reply: '{items: [{id, name, url}]}'
+  ovos.tv.own.add:
+    does: 'control panel: adds a stream, or a list of channels (M3U), once the user says they may watch it this way'
+    group: admin
+    data:
+      link: an https address
+      name: 'for one stream: what to call it'
+      sure: true – the user has checked
+    reply: '{added: how many} or {error: a label of the page}'
+  ovos.tv.own.remove:
+    does: 'control panel: takes a channel of the user''s out again'
+    group: admin
+    data:
+      id: the channel
+    reply: '{removed}'
+  ovos.local_only.changed:
+    does: finds nothing while the device keeps to itself
+    data:
+      enabled: true or false
+  ovos.local_only.status.response:
+    does: the same, as the answer when the provider asks
+    data:
+      enabled: true or false
+  mycroft.skills.install.complete:
+    does: looks for providers that were installed or removed
+  ovos.skills.install.complete:
+    does: looks for providers that were installed or removed
+  ovos.pip.install.complete:
+    does: looks for providers that were installed or removed
+  ovos.pip.uninstall.complete:
+    does: looks for providers that were installed or removed

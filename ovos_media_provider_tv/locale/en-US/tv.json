@@ -1,0 +1,22 @@
+{
+ "in": [
+  "in the",
+  "on the",
+  "in",
+  "on"
+ ],
+ "film_words": [
+  "the film",
+  "film",
+  "the movie",
+  "movie",
+  "the cartoon",
+  "cartoon",
+  "the channel",
+  "on tv"
+ ],
+ "own": "Added by you",
+ "lent_name": "The house's channels",
+ "lent_about": "Channels and programmes your house lends to this Emkay.",
+ "lends": "This also covers what the house lends to your Emkays."
+}

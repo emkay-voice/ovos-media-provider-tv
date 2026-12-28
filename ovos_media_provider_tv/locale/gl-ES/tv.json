@@ -1,0 +1,18 @@
+{
+ "in": [
+  "na",
+  "no",
+  "en"
+ ],
+ "film_words": [
+  "a película",
+  "película",
+  "os debuxos",
+  "a canle",
+  "na tele"
+ ],
+ "own": "Engadida por ti",
+ "lent_name": "As canles da casa",
+ "lent_about": "Canles e programación que a túa casa lle presta a este Emkay.",
+ "lends": "Isto vale tamén para o que a casa lles presta aos teus Emkay."
+}

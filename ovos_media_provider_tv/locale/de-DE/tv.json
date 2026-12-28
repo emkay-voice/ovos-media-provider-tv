@@ -1,0 +1,20 @@
+{
+ "in": [
+  "im",
+  "in der",
+  "in",
+  "auf dem",
+  "auf"
+ ],
+ "film_words": [
+  "den film",
+  "film",
+  "den zeichentrickfilm",
+  "den kanal",
+  "im fernsehen"
+ ],
+ "own": "Von dir hinzugefügt",
+ "lent_name": "Die Sender des Hauses",
+ "lent_about": "Sender und Programm, die dein Haus diesem Emkay leiht.",
+ "lends": "Das gilt auch für das, was das Haus deinen Emkays leiht."
+}

@@ -1,0 +1,21 @@
+{
+ "in": [
+  "dans la",
+  "dans le",
+  "dans",
+  "sur la",
+  "sur le",
+  "sur"
+ ],
+ "film_words": [
+  "le film",
+  "film",
+  "le dessin animé",
+  "la chaîne",
+  "à la télé"
+ ],
+ "own": "Ajouté par toi",
+ "lent_name": "Les chaînes de la maison",
+ "lent_about": "Les chaînes et les programmes que ta maison prête à cet Emkay.",
+ "lends": "Cela vaut aussi pour ce que la maison prête à tes Emkay."
+}

@@ -1,0 +1,17 @@
+{
+ "in": [
+  "i",
+  "på"
+ ],
+ "film_words": [
+  "filmen",
+  "film",
+  "den tecknade filmen",
+  "kanalen",
+  "på tv"
+ ],
+ "own": "Tillagd av dig",
+ "lent_name": "Husets kanaler",
+ "lent_about": "Kanaler och program som ditt hus lånar ut till den här Emkay.",
+ "lends": "Det gäller även det som huset lånar ut till dina Emkay-enheter."
+}

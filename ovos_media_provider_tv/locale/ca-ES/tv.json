@@ -1,0 +1,18 @@
+{
+ "in": [
+  "a la",
+  "al",
+  "a"
+ ],
+ "film_words": [
+  "la pel·lícula",
+  "pel·lícula",
+  "els dibuixos",
+  "el canal",
+  "a la tele"
+ ],
+ "own": "Afegida per tu",
+ "lent_name": "Els canals de la casa",
+ "lent_about": "Canals i programació que la teva casa deixa a aquest Emkay.",
+ "lends": "Això val també per al que la casa deixa als teus Emkay."
+}

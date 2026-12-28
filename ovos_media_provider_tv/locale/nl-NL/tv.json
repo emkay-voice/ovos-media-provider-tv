@@ -1,0 +1,20 @@
+{
+ "in": [
+  "in de",
+  "in het",
+  "op de",
+  "in",
+  "op"
+ ],
+ "film_words": [
+  "de film",
+  "film",
+  "de tekenfilm",
+  "de zender",
+  "op tv"
+ ],
+ "own": "Door jou toegevoegd",
+ "lent_name": "De zenders van het huis",
+ "lent_about": "Zenders en programma's die je huis aan deze Emkay uitleent.",
+ "lends": "Dit geldt ook voor wat het huis aan je Emkays uitleent."
+}

@@ -1,0 +1,48 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ovos-media-provider-tv"
+version = "0.1.0a1"
+description = "\"Play France 24\": television channels and films by their name, for OpenVoiceOS' media player. The channels come from small providers, one for each source, and from you. Made for Emkay, works on any OpenVoiceOS with a screen"
+readme = "README.md"
+license = {text = "Apache-2.0"}
+authors = [{name = "emkay-voice"}]
+maintainers = [{name = "Andreas Lorensen"}]
+requires-python = ">=3.10"
+keywords = ["ovos", "openvoiceos", "plugin", "media-provider", "ocp", "television", "iptv", "video", "emkay"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "License :: OSI Approved :: Apache Software License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Multimedia :: Video",
+]
+dependencies = [
+    "ovos-plugin-manager>=2.8.0a1",
+    "ovos-bus-client>=0.0.8",
+    "ovos-config>=0.0.12",
+    "ovos-utils>=0.0.38",
+    "ovos-spec-tools",
+    "ovos-broadcast-guide>=0.1.0a2",
+    "mediavocab>=1.3.0a3",
+    "requests",
+]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[project.urls]
+Homepage = "https://github.com/emkay-voice/ovos-media-provider-tv"
+Issues = "https://github.com/emkay-voice/ovos-media-provider-tv/issues"
+Emkay = "https://github.com/emkay-voice/emkay"
+Icon = "https://raw.githubusercontent.com/emkay-voice/ovos-media-provider-tv/main/icon.png"
+
+[project.entry-points."opm.media.provider"]
+tv = "ovos_media_provider_tv:TVMediaProvider"
+
+[tool.setuptools]
+packages = ["ovos_media_provider_tv"]
+
+[tool.setuptools.package-data]
+ovos_media_provider_tv = ["locale/**/*", "*.json", "*.svg"]
